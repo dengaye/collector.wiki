@@ -90,7 +90,25 @@ customElements.define("custom-component", CustomComponent, { extends: "p" });
 
 #### - this.attachShadow
   
-创建一个内部的 shadow dom
+创建一个内部的 shadow dom。将自定义元素的 DOM 树附加到元素上，并且对页面中运行的 Javascript 和 CSS 因此其内部结构。
+
+一些术语：
+
+- Shadow host。Shadow DOM 附加的 DOM，即常规的 DOM 元素
+- Shadow tree。Shadow 树
+- Shadow boundary。Shadow 树结束的地方，也是常规 dom 开始地方
+- Shadow root。Shadow 树的根节点
+
+浏览器已经实现了一些 shadow dom，比如我们的 input、video 等。
+
+创建一个 shadow dom:
+
+```
+const shadow = host.attachShadow({ mode: "open" });
+const span = document.createElement("span");
+span.textContent = "I'm in the shadow DOM";
+shadow.appendChild(span)
+```
 
 ### 3. 使用
 
