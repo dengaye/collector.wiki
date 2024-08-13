@@ -25,3 +25,11 @@
 这里使用的 `node_modules`
 使用方法：
 - 快捷键 shift + ctrl + p，输入 search node_modules，回车后，可以继续输入想要找的 package
+
+# todo highlight —— 对 TODO 进行高亮
+
+# Error Lens —— 行内显示报错信息，不需要手动在波浪线上 hover 也能看到
+
+# Stats Bar —— 展示 CUP 
+
+
